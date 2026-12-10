@@ -52,4 +52,4 @@ jupyter notebook airbnb_data_analysis.ipynb
 
 **Touseef Ahmed**
 Mathematics graduate | Data Analysis with Python
-[GitHub](https://github.com/Mtouseefahmed)
+[GitHub](https://github.com/Mtouseefahmad)
